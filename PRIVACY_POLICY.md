@@ -1,12 +1,12 @@
-# Route2029 Vitals Privacy Policy
+# Pacemint Privacy Policy
 
 Effective date: September 16, 2026
 
-Route2029 Vitals is a local-first personal planning and progress-tracking application. This policy explains how the app handles information.
+Pacemint is a local-first personal planning and progress-tracking application. This policy explains how the app handles information.
 
 ## Summary
 
-Route2029 Vitals does not send personal data to the developer, does not require an account, does not include advertising or third-party analytics, and does not track users across apps or websites. The app's primary data processing occurs on the user's device.
+Pacemint does not send personal data to the developer, does not require an account, does not include advertising or third-party analytics, and does not track users across apps or websites. The app's primary data processing occurs on the user's device.
 
 ## Information handled on the device
 
@@ -18,19 +18,19 @@ This on-device processing is not data collection under Apple's App Privacy defin
 
 ## Notifications and biometric authentication
 
-If the user enables reminders, Route2029 Vitals asks iOS to schedule local notifications. Reminder settings and notification content remain on the device. The app does not operate a push-notification server.
+If the user enables reminders, Pacemint asks iOS to schedule local notifications. Reminder settings and notification content remain on the device. The app does not operate a push-notification server.
 
-If the user enables App Lock, biometric authentication is performed by iOS through LocalAuthentication. Route2029 Vitals receives only the success or failure result and never receives, stores, or transmits Face ID, Touch ID, or Optic ID biometric data.
+If the user enables App Lock, biometric authentication is performed by iOS through LocalAuthentication. Pacemint receives only the success or failure result and never receives, stores, or transmits Face ID, Touch ID, or Optic ID biometric data.
 
 ## Backups, exports, and imports
 
-Users may explicitly export a JSON backup or metric-entry CSV file. Exported files are plaintext and may contain sensitive information. The user chooses the destination through the system file interface. After export, the selected storage provider and its sharing or synchronization settings control that copy. Route2029 Vitals and its developer do not receive the exported file.
+Users may explicitly export a JSON backup or metric-entry CSV file. Exported files are plaintext and may contain sensitive information. The user chooses the destination through the system file interface. After export, the selected storage provider and its sharing or synchronization settings control that copy. Pacemint and its developer do not receive the exported file.
 
 Users may select a JSON backup to restore. The app reads and validates the selected file locally, including its format, schema version, checksum, fields, and record references. The file is not uploaded to the developer.
 
 ## Data sharing, advertising, and tracking
 
-Route2029 Vitals does not sell personal data, share personal data with the developer or data brokers, display advertisements, use advertising identifiers, or combine app data with third-party data for advertising or measurement. No third-party SDKs are integrated in the current version.
+Pacemint does not sell personal data, share personal data with the developer or data brokers, display advertisements, use advertising identifiers, or combine app data with third-party data for advertising or measurement. No third-party SDKs are integrated in the current version.
 
 ## Retention and deletion
 
@@ -44,7 +44,7 @@ No security measure can eliminate every risk. Users should store exported files 
 
 ## Children's privacy
 
-Route2029 Vitals is a general personal productivity tool and is not directed to children. The app does not knowingly collect personal information from children or any other users because it does not transmit user records to the developer.
+Pacemint is a general personal productivity tool and is not directed to children. The app does not knowingly collect personal information from children or any other users because it does not transmit user records to the developer.
 
 ## Changes to this policy
 
@@ -52,4 +52,4 @@ This policy may be updated when the app's data practices or features change. The
 
 ## Contact
 
-For privacy questions, open an issue in the project's support repository: <https://github.com/Lynn99208334/Route2029Vitals-support/issues>.
+For privacy questions, open an issue in the project's support repository: <https://github.com/Lynn99208334/pacemint-support/issues>.

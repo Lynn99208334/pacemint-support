@@ -1,6 +1,6 @@
-# Route2029 Vitals Support
+# Pacemint Support
 
-Route2029 Vitals is a local-first iPhone app for tracking weighted personal goals, metrics, projects, and tasks.
+Pacemint is a local-first iPhone app for tracking weighted personal goals, metrics, projects, and tasks.
 
 ## Before requesting help
 
@@ -11,9 +11,9 @@ Route2029 Vitals is a local-first iPhone app for tracking weighted personal goal
 
 ## Contact support
 
-Open a support request at <https://github.com/Lynn99208334/Route2029Vitals-support/issues> and include the non-sensitive diagnostic details above.
+Open a support request at <https://github.com/Lynn99208334/pacemint-support/issues> and include the non-sensitive diagnostic details above.
 
-For privacy questions, see the [Privacy Policy](PRIVACY_POLICY.md). Route2029 Vitals has no account system or remote user-data store, so support cannot retrieve or restore data from your device.
+For privacy questions, see the [Privacy Policy](PRIVACY_POLICY.md). Pacemint has no account system or remote user-data store, so support cannot retrieve or restore data from your device.
 
 ## Backup and restore
 
@@ -29,4 +29,4 @@ For privacy questions, see the [Privacy Policy](PRIVACY_POLICY.md). Route2029 Vi
 
 ## Data deletion
 
-Use **Reset All Data** in Settings to delete Route2029 Vitals records and preferences from the device. Export a backup first if the data may be needed later.
+Use **Reset All Data** in Settings to delete Pacemint records and preferences from the device. Export a backup first if the data may be needed later.
