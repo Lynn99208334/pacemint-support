@@ -11,7 +11,7 @@ Pacemint is a local-first iPhone app for tracking weighted personal goals, metri
 
 ## Contact support
 
-Open a support request at <https://github.com/Lynn99208334/pacemint-support/issues> and include the non-sensitive diagnostic details above.
+Email <primevalElite@gmail.com> and include the non-sensitive diagnostic details above. You can also use **Report a Problem** inside the app.
 
 For privacy questions, see the [Privacy Policy](PRIVACY_POLICY.md). Pacemint has no account system or remote user-data store, so support cannot retrieve or restore data from your device.
 

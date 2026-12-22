@@ -14,6 +14,8 @@ The app lets users create categories, projects, goals, tasks, metrics, notes, pr
 
 The app also stores preferences on the device, including language, appearance, units, notification schedules, App Lock settings, and App Switcher privacy settings.
 
+An unsent "Report a Problem" draft (title, affected feature, and description, with the description limited to 10,000 characters) is kept as plaintext in the app's preferences until it is sent or discarded, and may be included in device backups such as iCloud or computer backups. Attachments are never stored in the draft.
+
 This on-device processing is not data collection under Apple's App Privacy definition because the developer and third parties do not receive or retain the data.
 
 ## Notifications and biometric authentication
@@ -52,4 +54,4 @@ This policy may be updated when the app's data practices or features change. The
 
 ## Contact
 
-For privacy questions, open an issue in the project's support repository: <https://github.com/Lynn99208334/pacemint-support/issues>.
+For privacy questions, email <primevalElite@gmail.com>.
