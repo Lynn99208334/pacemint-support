@@ -6,7 +6,7 @@ Pacemint is a local-first personal planning and progress-tracking application. T
 
 ## Summary
 
-Pacemint does not send personal data to the developer, does not require an account, does not include advertising or third-party analytics, and does not track users across apps or websites. The app's primary data processing occurs on the user's device.
+Pacemint does not automatically send personal data to the developer, does not require an account, does not include advertising or third-party analytics, and does not track users across apps or websites. The app's primary data processing occurs on the user's device.
 
 ## Information handled on the device
 
@@ -23,6 +23,10 @@ This on-device processing is not data collection under Apple's App Privacy defin
 If the user enables reminders, Pacemint asks iOS to schedule local notifications. Reminder settings and notification content remain on the device. The app does not operate a push-notification server.
 
 If the user enables App Lock, biometric authentication is performed by iOS through LocalAuthentication. Pacemint receives only the success or failure result and never receives, stores, or transmits Face ID, Touch ID, or Optic ID biometric data.
+
+## Reporting a problem
+
+The optional "Report a Problem" feature opens your Mail app with a draft addressed to the developer. The draft contains the title, affected feature, and description you entered, plus the app version, iOS version, device model, and language. Attachments (screenshots or files) are included only if you add them. Nothing is sent unless you review the draft and press Send in the Mail app. The developer receives the email, including your email address, and uses it only to answer and fix the problem. Do not include sensitive information in a report.
 
 ## Backups, exports, and imports
 
